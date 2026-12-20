@@ -11,5 +11,7 @@
 ## How to run
 
 1)Run "git clone https://github.com/JamesN05/computational-theory.git" on command line within the directory you want the repository in.
+
 2)Enter the directory of your repository and run "pip install -r requirements.txt" to download all the necessary python packages.
+
 3)In your file explorer, in the directory search bar type "code ." to open the repository in an ide.
